@@ -1320,8 +1320,10 @@ export default function Hero() {
                     albinbiju0330@gmail.com
                   </span>
                 </div>
-              
-              <div>
+              </a>
+
+
+                            <div>
                   <p className="text-xs text-[#A9B5C2]">
                     Phone No
                   </p>
@@ -1335,8 +1337,6 @@ export default function Hero() {
                    +91 6383764278
                   </span>
                 </div>
-
-              </a>
 
               {/* Social */}
 

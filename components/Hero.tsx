@@ -127,7 +127,7 @@ export default function Hero() {
                   View Projects <FaArrowRight />
                 </Link>
 
-                <a href="/resume.pdf" download className="btn-secondary">
+                <a href="/ALBIN__BIJU_RESUME.pdf" download className="btn-secondary">
                   <FaDownload /> Download Resume
                 </a>
               </div>

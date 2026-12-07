@@ -152,7 +152,7 @@ export default function Hero() {
                 <div className="absolute inset-0 rounded-full border border-[#EEF4ED]/20 p-2">
                   <div className="relative w-full h-full rounded-full overflow-hidden border border-[#134074]/70 bg-[#0B2545]">
                     <Image
-                      src="/profile.png"
+                      src="/profile.jpg"
                       alt="Albin Biju"
                       fill
                       priority

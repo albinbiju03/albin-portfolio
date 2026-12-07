@@ -59,7 +59,7 @@ const projects = [
     category: "Full-Stack Website Intelligence",
     description:
       "Engineered a high-performance web application providing deep automated audits across SEO, accessibility, and security. Integrated the Google Gemini API to convert raw metrics into structured executive summaries.",
-    image: "/webaudital.jpg", 
+    image: "/webaudital.jpg",
     technologies: ["Next.js", "TypeScript", "Django", "PostgreSQL", "Gemini API"],
     link: "https://webaudit-frontend.vercel.app/",
   },
@@ -68,7 +68,7 @@ const projects = [
     category: "Full-Stack Web Application",
     description:
       "Built a meal subscription platform supporting tiered plans with custom onboarding workflows. Integrated secure user authentication, role-based dashboards, and designed normalized database models via Django ORM.",
-    image: "/nutri-bowl.jpg", 
+    image: "/nutri-bowl.jpg",
     technologies: ["Python", "Django", "SQLite", "Django ORM"],
     link: "https://healthfit-hlu8.onrender.com/",
   },
@@ -77,7 +77,7 @@ const projects = [
     category: "Clinic Management Platform",
     description:
       "Developed a healthcare platform featuring service listings and interactive scheduling. Architected a relational database schema comprising 7 distinct models and implemented automated email triggers.",
-    image: "/smilecare.jpg", 
+    image: "/smilecare.jpg",
     technologies: ["Python", "Django", "SQLite", "REST APIs"],
     link: "#contact",
   },
@@ -97,7 +97,7 @@ export default function Hero() {
       <section id="home" className="min-h-screen flex items-center relative pt-28 pb-20">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-center">
-            
+
             {/* LEFT SIDE */}
             <div className="fade-up">
               <div className="availability mb-6">
@@ -127,7 +127,7 @@ export default function Hero() {
                   View Projects <FaArrowRight />
                 </Link>
 
-                <a href="/ALBIN__BIJU_RESUME.pdf" download className="btn-secondary">
+                <a href="/Albin Biju - Resume.pdf" download className="btn-secondary">
                   <FaDownload /> Download Resume
                 </a>
               </div>
@@ -151,7 +151,7 @@ export default function Hero() {
                 <div className="absolute inset-[-35px] rounded-full bg-[#134074]/30 blur-3xl" />
                 <div className="absolute inset-0 rounded-full border border-[#EEF4ED]/20 p-2">
                   <div className="relative w-full h-full rounded-full overflow-hidden border border-[#134074]/70 bg-[#0B2545]">
-                  <Image
+                    <Image
                       src="/profile.png"
                       alt="Albin Biju"
                       fill
@@ -252,7 +252,7 @@ export default function Hero() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-14">
             {projects.map((project) => (
               <article key={project.title} className="project-card overflow-hidden rounded-3xl glass group flex flex-col h-full">
-                
+
                 {/* Project Image */}
                 <div className="relative h-[150px] md:h-[180px] overflow-hidden shrink-0">
                   <Image src={project.image} alt={project.title} fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" className="project-image object-cover" />
